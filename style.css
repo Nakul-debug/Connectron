@@ -1,0 +1,107 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  height: 100vh;
+  margin: 0;
+  background: #0f172a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  background-image: url("image.jpeg");
+  background-size: cover;        
+  background-repeat: no-repeat; 
+  background-position: center;
+
+}
+
+.container {
+  background: #111827;
+  padding: 30px;
+  width: 460px;
+  border-radius: 10px;
+  text-align: center;
+  margin-left:130px;
+}
+
+.container h1 {
+  margin-bottom: 5px;
+  margin-top:auto;
+  font-size: 50px;
+}
+
+.container p {
+  color: #9ca3af;
+  font-size: 14px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 5px;
+  border: none;
+  outline: none;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background: #2563eb;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+.switch {
+  margin-top: 15px;
+  font-size: 13px;
+}
+
+.switch a {
+  color: #60a5fa;
+  text-decoration: none;
+}
+
+.error {
+  color: #f87171;
+  font-size: 13px;
+  margin-top: 10px;
+}
+.card {
+  background: #1f2933;
+  padding: 15px;
+  margin: 20px 0;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+button:disabled {
+  background: #4b5563;
+  cursor: not-allowed;
+}
+
+.logout {
+  margin-top: 25px;
+  background: #dc2626;
+}
+
+.logout:hover {
+  background: #b91c1c;
+}
+video {
+  width: 100%;
+  margin-top: 15px;
+  border-radius: 8px;
+}
+
